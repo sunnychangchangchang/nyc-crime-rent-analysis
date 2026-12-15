@@ -22,6 +22,17 @@ This project analyzes the relationship between **housing affordability and crime
 
 
 
+## 📈 Key Findings (2015–2024)
+
+- **Rents were flat before COVID, then surged.** NYC's median asking rent averaged $2,862 in 2015 and $2,847 in 2019, dipped to $2,626 in 2021, then rose **40%** to $3,677 in 2024.
+- **Growth varied widely by submarket.** From 2019 to 2024, rent growth ranged from **+3%** (Jamaica Hills) to **+70%** (Wakefield) across 132 neighborhoods. The Bronx grew fastest (+46%) and Manhattan slowest (+25%).
+- **Higher rent did not reliably buy safety.** Across 69 precincts in 2024, rent and severity-weighted crime were only weakly correlated (r = −0.26). Mid-priced precincts cost **~28% more** than low-priced ones (median rent $2,996 vs. $2,343) but had **more** weighted crime (15,089 vs. 13,137). Only the top tier was clearly safer (9,439 at $4,375).
+- **Rents rose even where crime rose.** Reported crime increased 23% from 2019 to 2024 (felonies +28%) and weighted crime rose in 87% of precincts, yet median rent rose in every precinct (median +26%).
+
+> Method: annual rent = average of StreetEasy monthly median asking rents; weighted crime uses the same weights as the Danger Ratio (Felony 3, Misdemeanor 2, Violation 1); rent tiers are terciles of 2024 precinct median rent. Reproduce with `python analysis/key_findings.py`.
+
+
+
 ## 🎥 Dashboard Demo
 
 > The GIF below demonstrates real-time interaction, filtering, and map exploration.
@@ -92,6 +103,7 @@ a normalized comparison of safety versus housing cost across NYC areas.
 .
 ├── app.py                         # Dash dashboard application
 ├── nyc-rent-crime-analysis.ipynb  # EDA & data processing notebook
+├── analysis/key_findings.py       # Reproduces the Key Findings section
 ├── NYC_Rent_Crime_Analysis_Report.pdf       # Full written analysis & methodology
 ├── assets/
 │   └── screenshots/
